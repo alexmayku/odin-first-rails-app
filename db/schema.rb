@@ -10,7 +10,11 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
+<<<<<<< HEAD
 ActiveRecord::Schema[8.1].define(version: 2025_12_09_121319) do
+=======
+ActiveRecord::Schema[8.1].define(version: 2025_12_09_063534) do
+>>>>>>> 428b0d404a57e8c41d6523662fa2f6d26b3ced76
   create_table "cars", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.string "make"
